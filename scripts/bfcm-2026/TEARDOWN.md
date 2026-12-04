@@ -1,6 +1,6 @@
 # Ending the BFCM 2026 sale
 
-**When:** Dec 1 2026, 00:00 America/Los_Angeles (end of Cyber Monday).
+**When:** Jan 1 2027, 00:00 America/Los_Angeles (end of Dec 31). Originally Dec 1 2026; extended through the holidays on 2026-12-03 with prices unchanged.
 Run steps 1 and 2 back to back; the storefront and prices should change within the same few minutes.
 
 ## 1. Take down the banner, marquee and black sale badge

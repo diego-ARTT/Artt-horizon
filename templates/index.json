@@ -11,7 +11,7 @@
   "sections": {
     "hero_bfcm_2026": {
       "type": "section",
-      "name": "BFCM 2026 banner",
+      "name": "Holiday 2026 banner",
       "blocks": {
         "group_bfcm_text": {
           "type": "group",
@@ -55,7 +55,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<h2>30% OFF EVERYTHING</h2>",
+                "text": "<h2>30% OFF</h2>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "center",
@@ -81,7 +81,7 @@
               "type": "text",
               "name": "t:names.text",
               "settings": {
-                "text": "<p>Black Friday through Cyber Monday · ends Nov 30</p>",
+                "text": "<p>Holiday sale extended · ends Dec 31</p>",
                 "width": "100%",
                 "max_width": "normal",
                 "alignment": "center",
