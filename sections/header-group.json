@@ -17,7 +17,7 @@
       "name": "t:names.marquee",
       "settings": {
         "enable_marquee": true,
-        "message": "BLACK FRIDAY · 30% OFF EVERYTHING · ENDS CYBER MONDAY",
+        "message": "HOLIDAY SALE · 30% OFF · ENDS DEC 31",
         "text_size": "small",
         "link": "shopify://collections/all",
         "speed": 72,
